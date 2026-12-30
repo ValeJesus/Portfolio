@@ -1,0 +1,39 @@
+{% extends "base_admin.html" %}
+{% block conteudo %}
+<h2>Novo certificado</h2>
+<form method="post" action="{{ url_for('admin.adicionar') }}" enctype="multipart/form-data">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <label>Nome<input name="nome" maxlength="120" required></label>
+  <div class="par">
+    <label>Carga horária (ex.: 8h)<input name="horas" maxlength="12"></label>
+    <label>Data (ex.: Mar/2026)<input name="data" maxlength="20"></label>
+  </div>
+  <label>Arquivo (PDF, PNG ou JPG, até 5 MB)<input type="file" name="arquivo" accept=".pdf,.png,.jpg,.jpeg"></label>
+  <button class="botao cheio">Publicar certificado</button>
+</form>
+
+<h2>Publicados</h2>
+{% for c in certificados %}
+<div class="item">
+  <p><strong>{{ c.nome }}</strong> <span class="apagado">{{ c.horas }} {{ c.data }}</span>
+  {% if c.arquivo %}<a class="link" href="{{ url_for('certificado', nome=c.arquivo) }}" target="_blank">Ver arquivo</a>{% endif %}</p>
+  <form class="em-linha" method="post" action="{{ url_for('admin.anexar', cid=c.id) }}" enctype="multipart/form-data">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <input type="file" name="arquivo" accept=".pdf,.png,.jpg,.jpeg" required aria-label="Arquivo de {{ c.nome }}">
+    <button class="botao">{{ "Trocar arquivo" if c.arquivo else "Anexar arquivo" }}</button>
+  </form>
+  <details>
+    <summary>Excluir</summary>
+    <form method="post" action="{{ url_for('admin.excluir', cid=c.id) }}">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <button class="botao">Confirmar exclusão</button>
+    </form>
+  </details>
+</div>
+{% endfor %}
+
+<form method="post" action="{{ url_for('admin.sair') }}">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <button class="botao">Sair</button>
+</form>
+{% endblock %}

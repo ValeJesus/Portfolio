@@ -1,294 +1,581 @@
-﻿<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfólio | João Vitor</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="navbar">
-      <div class="container navbar-inner">
-        <a href="#inicio" class="logo">&lt;Dev/&gt;</a>
-        <nav class="menu">
-          <a href="#inicio">Início</a>
-          <a href="#sobre">Sobre</a>
-          <a href="#skills">Skills</a>
-          <a href="#projetos">Projetos</a>
-          <a href="#contato">Contato</a>
-        </nav>
-      </div>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>João Vitor Vale | Desenvolvedor de Software</title>
+
+    <meta
+        name="description"
+        content="João Vitor Vale, desenvolvedor de software e técnico em Desenvolvimento de Sistemas em São Paulo. Projetos com Python, Java e React."
+    >
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="João Vitor Vale | Desenvolvedor de Software">
+    <meta
+        property="og:description"
+        content="Projetos, tecnologias e certificações. Disponível para estágio."
+    >
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "jobTitle": "Desenvolvedor de Software",
+        "name": "João Vitor Vale",
+        "sameAs": [
+            "https://github.com/ValeJesus"
+        ]
+    }
+    </script>
+
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap"
+    >
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- ========== NAVEGAÇÃO ========== -->
+
+    <header class="topo">
+        <div class="caixa topo-linha">
+
+            <a class="marca" href="#inicio">
+                <b>JV</b> João Vitor Vale
+            </a>
+
+            <button
+                class="menu-botao"
+                type="button"
+                aria-expanded="false"
+                aria-controls="menu"
+            >
+                Menu
+            </button>
+
+            <nav id="menu" aria-label="Seções">
+                <a href="#sobre">Sobre</a>
+                <a href="#tecnologias">Tecnologias</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#certificacoes">Certificações</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+        </div>
     </header>
 
-    <main>
-      <section id="inicio" class="section hero">
-        <div class="container hero-content">
-          <div>
-            <p class="hero-label">DESENVOLVEDOR FULL STACK</p>
-            <h1 class="hero-title">Olá, eu sou o <span>João Vitor</span></h1>
-            <p class="hero-text">
-              Transformo ideias em experiências digitais completas — do banco de dados à interface. Crio sites, apps e sistemas com foco em performance, usabilidade e design moderno.
+    <main id="conteudo">
+
+        <!-- ========== INÍCIO ========== -->
+
+        <section id="inicio" class="abertura">
+
+            <svg
+                class="trilhas"
+                viewBox="0 0 560 420"
+                preserveAspectRatio="xMaxYMid slice"
+                aria-hidden="true"
+            >
+                <path class="bloco" d="M560 0V420H330L560 160Z"/>
+                <path d="M40 330L370 0M110 370L320 170H560M110 470L370 190H560"/>
+            </svg>
+
+            <div class="caixa">
+
+                <p class="cargo">Desenvolvedor de Software</p>
+
+                <h1>João Vitor <em>Vale</em></h1>
+
+                <p class="formacao">
+                    Técnico em Desenvolvimento de Sistemas
+                </p>
+
+                <p class="resumo">
+                    Construindo soluções, aprendendo sempre e evoluindo na área de tecnologia.
+                </p>
+
+                <p class="situacao">
+                    <span class="disponivel">Disponível para estágio</span>
+                    <span>São Paulo, SP</span>
+                </p>
+
+                <div class="acoes">
+                    <a class="botao cheio" href="#projetos">
+                        Ver projetos
+                    </a>
+                </div>
+
+                <p class="redes">
+                    <a
+                        class="link"
+                        href="https://github.com/ValeJesus"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        GitHub
+                    </a>
+                </p>
+
+            </div>
+        </section>
+
+        <!-- ========== SOBRE ========== -->
+
+        <section id="sobre" class="secao caixa dupla">
+
+            <h2>Sobre mim</h2>
+
+            <div>
+
+                <p class="texto-grande">
+                    Sou um desenvolvedor em formação, com 3 anos de curso técnico em Desenvolvimento de Sistemas na ETEC Professor Camargo Aranha. Tenho interesse em back-end e análise de dados, e em construir projetos que ajudem pessoas.
+                </p>
+
+                <dl class="ficha">
+
+                    <div>
+                        <dt>Formação</dt>
+                        <dd>
+                            Técnico em Desenvolvimento de Sistemas,
+                            ETEC Professor Camargo Aranha
+                        </dd>
+                    </div>
+
+                    <div>
+                        <dt>Conclusão</dt>
+                        <dd>2026</dd>
+                    </div>
+
+                    <div>
+                        <dt>Projetos</dt>
+                        <dd>
+                            <a href="#turmaapp">TurmaApp</a>,
+                            <a href="#neurolearn">NeuroLearn</a>,
+                            <a href="#penelopetasks">PenelopeTasks</a>
+                        </dd>
+                    </div>
+
+                    <div>
+                        <dt>Aprendizado contínuo</dt>
+                        <dd>
+                            <a href="#certificacoes">3 certificações</a>
+                        </dd>
+                    </div>
+
+                </dl>
+            </div>
+        </section>
+
+        <!-- ========== TECNOLOGIAS ========== -->
+
+        <section id="tecnologias" class="secao caixa dupla">
+
+            <h2>Tecnologias</h2>
+
+            <div class="tabela">
+
+                <div class="linha-tec">
+                    <h3>Back-end</h3>
+
+                    <ul>
+                        <li>
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" width="22" height="22">
+                            Python
+                        </li>
+
+                        <li>
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="" width="22" height="22">
+                            Java
+                        </li>
+
+                        <li>
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg" alt="" width="22" height="22">
+                            Spring Boot
+                        </li>
+
+                        <li>
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" alt="" width="22" height="22">
+                            FastAPI
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="linha-tec">
+                    <h3>Front-end</h3>
+
+                    <ul>
+                        <li>
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="" width="22" height="22">
+                            React
+                        </li>
+
+                        <li>
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="" width="22" height="22">
+                            TypeScript
+                        </li>
+
+                        <li>
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" width="22" height="22">
+                            JavaScript
+                        </li>
+
+                        <li>
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="" width="22" height="22">
+                            HTML
+                        </li>
+
+                        <li>
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="" width="22" height="22">
+                            CSS
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="linha-tec">
+                    <h3>Banco de dados</h3>
+
+                    <ul>
+                        <li>
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="" width="22" height="22">
+                            PostgreSQL
+                        </li>
+
+                        <li>
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/sqlite/sqlite-original.svg" alt="" width="22" height="22">
+                            SQLite
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="linha-tec">
+                    <h3>Versionamento</h3>
+
+                    <ul>
+                        <li>
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="" width="22" height="22">
+                            Git
+                        </li>
+
+                        <li>
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="" width="22" height="22">
+                            GitHub
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========== PROJETOS ========== -->
+
+        <section id="projetos" class="secao caixa">
+
+            <div class="cabecalho">
+
+                <h2>Projetos</h2>
+
+                <a
+                    class="link"
+                    href="https://github.com/ValeJesus"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    Ver meu GitHub
+                </a>
+
+            </div>
+
+            <article class="projeto" id="turmaapp">
+
+                <div class="projeto-titulo">
+                    <h3>
+                      <a
+        href="https://github.com/ValeJesus/lone-central"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+    LoneCentral</a>
+                    </h3>
+                    <p class="apagado">Em planejamento</p>
+                </div>
+
+                <div>
+
+                    <p class="texto-grande">
+                        Aplicativo para organização de turmas, com calendário,
+                        ranking de estudos e biblioteca de materiais.
+                    </p>
+
+                    <dl class="detalhes">
+                        <dt>Problema</dt>
+                        <dd>
+                            Organização, comunicação e conteúdos de uma turma
+                            ficam espalhados. A ideia é reunir tudo em um lugar.
+                        </dd>
+
+                        <dt>Tecnologias</dt>
+                        <dd>React, Java, PostgreSQL</dd>
+                    </dl>
+
+                </div>
+            </article>
+
+            <article class="projeto" id="neurolearn">
+
+                <div class="projeto-titulo">
+                    <h3>
+                      <a
+        href="https://github.com/bessa2121/TCC"
+        target="_blank"
+        rel="noopener noreferrer"
+    >NeuroLearn</a>
+    
+                    </h3>
+                    <p class="apagado">Trabalho de Conclusão de Curso</p>
+                </div>
+
+                <div>
+
+                    <p class="texto-grande">
+                        Plataforma que utiliza inteligência artificial
+                        para adaptar conteúdos de estudo a estudantes com TEA.
+                    </p>
+
+                    <dl class="detalhes">
+                        <dt>Problema</dt>
+                        <dd>
+                            Materiais de estudo nem sempre são acessíveis
+                            para estudantes com TEA.
+                        </dd>
+
+                        <dt>Tecnologias</dt>
+                        <dd>Spring Boot, React, PostgreSQL</dd>
+                    </dl>
+
+                </div>
+            </article>
+
+            <article class="projeto" id="penelopetasks">
+
+                <div class="projeto-titulo">
+                    <h3>
+                      <a
+        href="https://github.com/ValeJesus/penelopeTasks"
+        target="_blank"
+        rel="noopener noreferrer"
+    >PenelopeTasks</a>
+                    </h3>
+                    <p class="apagado">CRUDE</p>
+                </div>
+
+                <div>
+
+                    <p class="texto-grande">
+                        Gerenciador de tarefas simples e eficiente,
+                        com autenticação e banco de dados.
+                    </p>
+
+                    <dl class="detalhes">
+                        <dt>Problema</dt>
+                        <dd>
+                            Organizar as tarefas do dia a dia em um só lugar,
+                            com acesso protegido por login.
+                        </dd>
+
+                        <dt>Minha participação</dt>
+                        <dd>Projeto pessoal, com front-end e back-end.</dd>
+
+                        <dt>Tecnologias</dt>
+                        <dd>Python, FastAPI, React, SQLite</dd>
+                    </dl>
+
+                </div>
+            </article>
+
+        </section>
+
+        <!-- ========== CONQUISTAS ========== -->
+
+        <section
+            class="caixa conquista c1"
+            aria-labelledby="hackathon-game-on"
+        >
+            <p>Equipe vencedora</p>
+
+            <h2 id="hackathon-game-on">
+                Hackathon Game On Tech
+            </h2>
+
+            <p>
+                Participei com a minha equipe e vencemos.
+                Uma conquista de colaboração, desenvolvimento
+                e resolução de problemas reais.
             </p>
-          </div>
+        </section>
 
-          <div class="hero-actions">
-            <a href="#contato" class="btn btn-primary">Fale comigo</a>
-            <a href="#projetos" class="btn btn-secondary">Ver projetos</a>
-          </div>
+        <section
+            class="caixa conquista c2"
+            aria-labelledby="hackathon-modo-historia"
+        >
+            <p>Segundo lugar</p>
 
-          <div class="social-list">
-            <a href="#" aria-label="GitHub">G</a>
-            <a href="#" aria-label="LinkedIn">in</a>
-            <a href="#" aria-label="Email">✉</a>
-          </div>
-        </div>
-      </section>
+            <h2 id="hackathon-modo-historia">
+                Hackathon GO — Modo História
+            </h2>
 
-      <section id="sobre" class="section">
-        <div class="container section-heading">
-          <span>Sobre mim</span>
-          <h2>Quem sou eu</h2>
-          <p class="section-subtitle">
-            Com mais de 5 anos de experiência, sou apaixonado por criar soluções completas que unem performance, design e funcionalidade. Trabalho com metodologias ágeis e sempre busco entregar código limpo e escalável.
-          </p>
-        </div>
+            <p>
+                Participei com a minha equipe e conquistamos
+                o segundo lugar. Uma experiência de colaboração,
+                desenvolvimento e resolução de problemas reais.
+            </p>
+        </section>
 
-        <div class="container cards-grid">
-          <article class="service-card">
-            <div class="service-icon">&lt;/&gt;</div>
+        <section
+            class="caixa conquista c3"
+            aria-labelledby="hackathon-eseg"
+        >
+            <p>Segundo lugar</p>
+
+            <h2 id="hackathon-eseg">
+                Hackathon ESEG
+            </h2>
+
+            <p>
+                Participei com a minha equipe e conquistamos
+                o segundo lugar. Uma experiência de colaboração,
+                desenvolvimento e resolução de problemas reais.
+            </p>
+        </section>
+
+        <!-- ========== CERTIFICAÇÕES ========== -->
+
+        <section id="certificacoes" class="secao caixa dupla">
+
+            <h2>Certificações</h2>
+
+            <ul class="tabela certificados">
+
+                <li>
+                    <span>Bradesco: GenAI &amp; Dados</span>
+                    <span class="apagado">52h</span>
+                    <span class="apagado">Fev/2026</span>
+                </li>
+
+                <li>
+                    <span>GitHub Copilot (DIO)</span>
+                    <span class="apagado">12h</span>
+                    <span class="apagado">Jan/2026</span>
+                </li>
+
+                <li>
+                    <span>Alura: Python, crie a sua primeira aplicação</span>
+                    <span class="apagado">8h</span>
+                    <span class="apagado">Mar/2026</span>
+                </li>
+
+            </ul>
+        </section>
+
+        <!-- ========== CONTATO ========== -->
+
+        <section id="contato" class="secao caixa dupla">
+
             <div>
-              <h3 class="service-title">Frontend</h3>
-              <p class="service-desc">React, Next.js, TypeScript</p>
+
+                <h2>Contato</h2>
+
+                <p class="apagado">
+                    Estou aberto a oportunidades, projetos e parcerias.
+                    Escreva e a mensagem chega direto no meu e-mail.
+                </p>
+
+                <p class="redes">
+                    <a
+                        class="link"
+                        href="https://github.com/ValeJesus"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        GitHub
+                    </a>
+                </p>
+
             </div>
-          </article>
 
-          <article class="service-card">
-            <div class="service-icon">≡</div>
-            <div>
-              <h3 class="service-title">Backend</h3>
-              <p class="service-desc">Node.js, Python, APIs REST</p>
-            </div>
-          </article>
+            <form id="formulario" novalidate>
 
-          <article class="service-card">
-            <div class="service-icon">◉</div>
-            <div>
-              <h3 class="service-title">Banco de Dados</h3>
-              <p class="service-desc">PostgreSQL, MongoDB, Redis</p>
-            </div>
-          </article>
+                <div class="par">
 
-          <article class="service-card">
-            <div class="service-icon">✦</div>
-            <div>
-              <h3 class="service-title">DevOps</h3>
-              <p class="service-desc">Docker, CI/CD, AWS</p>
-            </div>
-          </article>
-        </div>
-      </section>
+                    <label>
+                        Nome
+                        <input
+                            name="nome"
+                            autocomplete="name"
+                            maxlength="80"
+                            required
+                        >
+                    </label>
 
-      <section id="skills" class="section">
-        <div class="container section-heading">
-          <span>Tecnologias</span>
-          <h2>Minhas Skills</h2>
-        </div>
+                    <label>
+                        Seu e-mail
+                        <input
+                            name="email"
+                            type="email"
+                            autocomplete="email"
+                            maxlength="120"
+                            required
+                        >
+                    </label>
 
-        <div class="container skills-grid">
-          <div class="skill-icon" aria-label="Skill placeholder" title="Skill placeholder">
-            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAEklEQVQImWNgYGD4z8DAwMAAAQABDwC2ZQAAAABJRU5ErkJggg==" alt="Skill placeholder" />
-          </div>
-          <div class="skill-icon" aria-label="Skill placeholder" title="Skill placeholder">
-            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAEklEQVQImWNgYGD4z8DAwMAAAQABDwC2ZQAAAABJRU5ErkJggg==" alt="Skill placeholder" />
-          </div>
-          <div class="skill-icon" aria-label="Skill placeholder" title="Skill placeholder">
-            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAEklEQVQImWNgYGD4z8DAwMAAAQABDwC2ZQAAAABJRU5ErkJggg==" alt="Skill placeholder" />
-          </div>
-          <div class="skill-icon" aria-label="Skill placeholder" title="Skill placeholder">
-            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAEklEQVQImWNgYGD4z8DAwMAAAQABDwC2ZQAAAABJRU5ErkJggg==" alt="Skill placeholder" />
-          </div>
-          <div class="skill-icon" aria-label="Skill placeholder" title="Skill placeholder">
-            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAEklEQVQImWNgYGD4z8DAwMAAAQABDwC2ZQAAAABJRU5ErkJggg==" alt="Skill placeholder" />
-          </div>
-          <div class="skill-icon" aria-label="Skill placeholder" title="Skill placeholder">
-            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAEklEQVQImWNgYGD4z8DAwMAAAQABDwC2ZQAAAABJRU5ErkJggg==" alt="Skill placeholder" />
-          </div>
-        </div>
-      </section>
-
-      <section id="projetos" class="section">
-        <div class="container section-heading">
-          <span>Portfólio</span>
-          <h2>Projetos em Destaque</h2>
-        </div>
-
-        <div class="container projects-grid">
-          <article class="project-card featured-project">
-            <div class="project-preview">
-              <div class="preview-header">
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-              <div class="preview-body">
-                <div class="preview-panel"></div>
-                <div class="preview-sidebar">
-                  <div></div>
-                  <div></div>
-                  <div></div>
                 </div>
-              </div>
-            </div>
-            <div>
-              <h3>E-Commerce Dashboard</h3>
-              <p class="project-desc">Painel administrativo completo para gerenciamento de loja virtual com analytics em tempo real.</p>
-            </div>
-            <div class="project-meta">
-              <div class="project-tags">
-                <span class="tag">React</span>
-                <span class="tag">Node.js</span>
-                <span class="tag">PostgreSQL</span>
-                <span class="tag">Stripe</span>
-              </div>
-              <div class="project-actions">
-                <a href="#">Código</a>
-                <a href="#">Demo</a>
-              </div>
-            </div>
-          </article>
 
-          <article class="project-card featured-project">
-            <div class="project-preview">
-              <div class="preview-header">
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-              <div class="preview-body">
-                <div class="preview-panel"></div>
-                <div class="preview-sidebar">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                </div>
-              </div>
-            </div>
-            <div>
-              <h3>Chat Realtime</h3>
-              <p class="project-desc">Aplicação de chat em tempo real com WebSockets, autenticação e compartilhamento de arquivos.</p>
-            </div>
-            <div class="project-meta">
-              <div class="project-tags">
-                <span class="tag">Next.js</span>
-                <span class="tag">Socket.io</span>
-                <span class="tag">MongoDB</span>
-                <span class="tag">AWS S3</span>
-              </div>
-              <div class="project-actions">
-                <a href="#">Código</a>
-                <a href="#">Demo</a>
-              </div>
-            </div>
-          </article>
+                <label>
+                    Mensagem
+                    <textarea
+                        name="mensagem"
+                        rows="6"
+                        maxlength="3000"
+                        required
+                    ></textarea>
+                </label>
 
-          <article class="project-card featured-project">
-            <div class="project-preview">
-              <div class="preview-header">
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-              <div class="preview-body">
-                <div class="preview-panel"></div>
-                <div class="preview-sidebar">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                </div>
-              </div>
-            </div>
-            <div>
-              <h3>Task Flow</h3>
-              <p class="project-desc">Ferramenta de gerenciamento de projetos estilo Kanban com drag-and-drop e automações.</p>
-            </div>
-            <div class="project-meta">
-              <div class="project-tags">
-                <span class="tag">React</span>
-                <span class="tag">Python</span>
-                <span class="tag">Redis</span>
-                <span class="tag">Docker</span>
-              </div>
-              <div class="project-actions">
-                <a href="#">Código</a>
-                <a href="#">Demo</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
+                <label class="isca" aria-hidden="true">
+                    Não preencha
+                    <input
+                        name="site"
+                        tabindex="-1"
+                        autocomplete="off"
+                    >
+                </label>
 
-      <section id="contato" class="section">
-        <div class="container section-heading">
-          <span>Contato</span>
-          <h2>Vamos conversar?</h2>
-          <p class="section-subtitle">
-            Estou disponível para projetos freelance, oportunidades de trabalho ou apenas um bate-papo sobre tecnologia.
-          </p>
-        </div>
+                <button class="botao cheio" type="submit">
+                    Enviar mensagem
+                </button>
 
-        <div class="container contact-grid">
-          <div class="contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg>
-            <div>
-              <p><strong>joao@email.com</strong></p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3 5.18 2 2 0 0 1 5 3h3a2 2 0 0 1 2 1.72 12.43 12.43 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L9.91 10.09a16 16 0 0 0 6 6l1.45-1.45a2 2 0 0 1 2.11-.45 12.43 12.43 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <div>
-              <p><strong>+55 (11) 99999-9999</strong></p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v4.5"/><path d="M7 15l5 5 5-5"/><path d="M12 4v11"/></svg>
-            <div>
-              <p><strong>São Paulo, Brasil</strong></p>
-            </div>
-          </div>
+                <p id="retorno" role="status"></p>
 
-          <form id="contact-form" class="contact-form">
-            <div class="input-group">
-              <label for="name">Seu nome</label>
-              <input type="text" id="name" name="name" placeholder="Digite seu nome" required />
-            </div>
-            <div class="input-group">
-              <label for="email">Seu e-mail</label>
-              <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required />
-            </div>
-            <div class="input-group">
-              <label for="message">Sua mensagem</label>
-              <textarea id="message" name="message" placeholder="Deixe sua mensagem" required></textarea>
-            </div>
-            <button id="contact-button" type="submit" class="btn btn-primary">Enviar mensagem</button>
-          </form>
-        </div>
-      </section>
+            </form>
+        </section>
+
     </main>
 
-    <footer class="footer">
-      <div class="container footer-inner">
-        <p class="footer-text">© 2026 João Silva. Todos os direitos reservados.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="GitHub">G</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="Email">✉</a>
-        </div>
-      </div>
+    <!-- ========== RODAPÉ ========== -->
+
+    <footer class="caixa">
+        © 2026 João Vitor Vale
     </footer>
 
+    <!-- ========== JAVASCRIPT ========== -->
+
     <script src="script.js"></script>
-  </body>
+
+</body>
 </html>
